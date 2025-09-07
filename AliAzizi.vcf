@@ -1,0 +1,19 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//iPhone OS 18.6.2//EN
+N:العزيزي;علي;;;
+FN:علي العزيزي
+ORG:مركز تكنولوجيا السيارات;
+TITLE:أخصائي اجهزة فحص و برمجة المركبات
+EMAIL;type=INTERNET;type=WORK;type=pref:autotechcenter.ps@gmail.com
+TEL;type=CELL;type=VOICE;type=pref:+972 59-9150128
+item1.ADR;type=HOME;type=pref:;;شارع فيصل\n١٠٠ متر غرب مستوصف الرحمة;نابلس;;;Israel
+item1.X-ABADR:il
+X-SOCIALPROFILE;type=Instagram;x-user="https://www.instagram.com/atcpal?igsh=MTd3NTlxZ3RrdmIycA==":x-apple:https%3A//www.instagram.com/atcpal%3Figsh=MTd3NTlxZ3RrdmIycA==
+X-SOCIALPROFILE;type=facebook:http://www.facebook.com/https%3A//www.facebook.com/share/15wpypQLzR/%3Fmibextid=wwXIfr
+X-SOCIALPROFILE;type=WA Business;x-user=wa.me/972599150128:x-apple:wa.me/972599150128
+X-SOCIALPROFILE;type=TikTok;x-user="https://www.tiktok.com/@atc.ps?_t=ZS-8zWvOvc2Veh&_r=1":x-apple:https%3A//www.tiktok.com/@atc.ps%3F_t=ZS-8zWvOvc2Veh&_r=1
+NOTE:نعمل من السبت الى الخميس
+item2.URL;type=pref:https://linktr.ee/atc.ps?utm_source=linktree_profile_share&ltsid=0f0fd5fb-48a0-4dda-bf20-702ec7946f22
+item2.X-ABLabel:معلوماتنا
+END:VCARD
